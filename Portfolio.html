@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Portfolio | UWU/ICT/24/046</title>
+    <style>
+        /* Black Grey Abstract Geometric Portfolio Design Theme */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #1e1e24;
+            color: #e0e0e6;
+            line-height: 1.6;
+        }
+
+        /* Abstract Geometric Header */
+        header {
+            background: linear-gradient(135deg, #111115 25%, transparent 25%) -50px 0,
+                        linear-gradient(225deg, #111115 25%, transparent 25%) -50px 0,
+                        linear-gradient(315deg, #111115 25%, transparent 25%),
+                        linear-gradient(45deg, #111115 25%, transparent 25%);
+            background-size: 100px 100px;
+            background-color: #1a1a22;
+            color: #ffffff;
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 4px solid #4a4a5a;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 5px;
+            letter-spacing: 4px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        header h2 {
+            font-size: 1.5rem;
+            color: #8a8a9e;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        .student-badge {
+            background-color: #3a3a46;
+            display: inline-block;
+            padding: 6px 20px;
+            border-radius: 4px;
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            border: 1px solid #5a5a6a;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Content Assignment Cards */
+        .card {
+            background: #25252d;
+            border-radius: 6px;
+            margin-bottom: 40px;
+            overflow: hidden;
+            border: 1px solid #3a3a46;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .card-header {
+            background-color: #111115;
+            padding: 20px 25px;
+            border-bottom: 1px solid #3a3a46;
+        }
+
+        .card-header h3 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .card-body {
+            padding: 25px;
+        }
+
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            font-size: 0.85rem;
+            background: #1a1a22;
+            padding: 15px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #5a5a6a;
+        }
+
+        .meta-item strong {
+            color: #aaaaee;
+        }
+
+        .meta-item a {
+            color: #6cdef4;
+            text-decoration: none;
+        }
+
+        .meta-item a:hover {
+            text-decoration: underline;
+        }
+
+        /* Image Placeholder Box */
+        .image-placeholder {
+            background: #1a1a22;
+            border: 2px dashed #4a4a5a;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 25px;
+            color: #8a8a9e;
+            font-size: 0.9rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .content-block {
+            margin-bottom: 25px;
+        }
+
+        .content-block h4 {
+            color: #ffffff;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #3a3a46;
+            padding-bottom: 4px;
+        }
+
+        .content-block p {
+            color: #cccccc;
+            text-align: justify;
+        }
+
+        /* Vocabulary Section */
+        .vocab-box {
+            background: #1a1a22;
+            padding: 15px;
+            border-radius: 4px;
+            margin-top: 15px;
+        }
+
+        .vocab-title {
+            font-weight: bold;
+            color: #8a8a9e;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .vocab-list {
+            list-style: none;
+        }
+
+        .vocab-list li {
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            border-bottom: 1px dashed #2a2a35;
+            padding-bottom: 6px;
+        }
+
+        .vocab-list li:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .word {
+            color: #6cdef4;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #111115;
+            color: #6a6a7a;
+            font-size: 0.9rem;
+            margin-top: 80px;
+            border-top: 1px solid #2a2a35;
+        }
+    </style>
+</head>
+<body> 
+
+    <header>
+        <h1>PORTFOLIO</h1>
+        <h2>2026</h2>
+        <p>Enjoy my work!</p>
+        <div class="student-badge">ID: UWU/ICT/24/046</div>
+    </header>
+
+    <div class="container">
+
+        <!-- CONTENT 1 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>1. Waymo's Case for a Driverless Future</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/01/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 25 MAY 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/Gqy1E5piq1w?si=1rdDwBY64wvD-RVT" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="1.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>This interview features Sal Khan interviewing Tekedra Mawakana, Co-CEO of Waymo, about the current scale and safety of Autonomous Vehicle (AV) technology. Waymo operates 3,000 vehicles across 11 U.S. cities, providing 500,000 trips weekly, with plans to double it by late 2026. The core concept is replacing dangerous human driving with safer AI systems; data shows Waymo has achieved a 13x reduction in injury-causing crashes. Mawakana differentiates true full autonomy (Level 4/5) from basic driver-assist tools. She also explains how AV fleets can optimize urban planning by repurposing parking lots into parks and creating new jobs in fleet maintenance.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>This interview is really eye-opening because it uses real data to show that self-driving cars are safe. A 13x drop in crashes proves that technology can be much safer than human drivers. I also love the idea about changing cities. The fact that we can turn parking lots into green parks shows that this technology is not just about better cars, but about making our whole society better.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Autonomous:</span> Operating independently without direct human control.</li>
+                        <li><span class="word">Status quo:</span> The existing state of affairs or current standard.</li>
+                        <li><span class="word">Repurpose:</span> To adapt something for a different use or purpose.</li>
+                        <li><span class="word">Apprenticeship:</span> A program where someone learns a trade through hands-on experience.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 2 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>2. Mark Rober's $60 Million Science Experiment</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/02/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 27 MAY 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/RDFGkBE2O50?si=8dOO14X4Sv8r6gYr" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="2.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>In this TED Talk, former NASA engineer and science YouTuber Mark Rober explains his mission to transform STEM education through a method called "hiding the vegetables." This technique uses curiosity, humor, and hands-on experiments (like liquid nitrogen explosions and squirrel obstacle courses) to make complex science equations inherently interesting. Rober unveils his secret 2.5-year project: a high-quality STEM curriculum for grades 3 to 8. Despite a $60 million development cost, he announces that all lesson plans and materials will be 100% free for teachers forever.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>In my opinion, Mark Rober provides a brilliant solution to modern educational boredom. Instead of forcing students into rote memorization, connecting lessons to emotional and visceral experiences makes information stick naturally. I truly admire his generosity in making a $60 million curriculum completely free, which directly empowers underpaid school teachers and gives students worldwide an equal chance to love science.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Visceral experience:</span> An experience that triggers a deep, inward emotional reaction rather than just a logical thought.</li>
+                        <li><span class="word">Rote memorization:</span> Learning something by pure repetition without understanding the underlying concept.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 3 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>3. The Simple Habit for a Happier Social Life</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/03/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 28 MAY 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/myjZrpMVLRE?si=rxxRuCUWWcAwUXkG" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="3.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>In this TED Talk, behavioral scientist Nicholas Epley explores the paradox of human connection. Although humans are naturally social creatures, we often avoid talking to strangers due to a fear of awkwardness or rejection. Through experiments like "The Train Experiment," Epley proves that talking to strangers significantly improves people's moods, and we consistently underestimate how much others enjoy being approached. He encourages using "data-driven courage" to overcome these fearful assumptions, share compliments, and embrace deep, meaningful connections in daily life.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>In my opinion, this talk highlights a very common mental barrier in modern society, where people prefer looking at their phones rather than talking to someone next to them. I completely agree with Epley that our fear of awkwardness is misplaced pessimism. Pushing ourselves to start a conversation or give a genuine compliment not only brightens someone else's day but also improves our own mental well-being. It is a powerful reminder to step out of our comfort zones.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Misplaced pessimism:</span> Having a negative outlook or fear about a situation that is actually groundless or incorrect.</li>
+                        <li><span class="word">Polarizing topics:</span> Topics that cause sharp division or contrast between two groups of people.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 4 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>4. The Fleeting Euphoria of Success</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/04/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 29 MAY 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/xjmUzxEPJeM?si=j3T23DOA2SofGm2F" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="4.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>In this talk, Debbie Millman, host of the Design Matters podcast, explores why the joy of achieving a major creative milestone often disappears almost immediately. She highlights how modern society's obsession with metrics (likes, followers, awards) drives a toxic cycle of constantly chasing the next goal. Millman argues that creators should shift their focus from external validation to the actual process of making. Using a mountain metaphor, she advises taking time to slowly walk up the mountain and enjoying the journey, rather than just focusing on reaching the cold and isolating peak.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>This talk describes a very relatable feeling that many students and professionals face. We often think that reaching a specific goal (like passing an exam or getting a job) will bring permanent happiness, but that satisfaction is usually short-lived. I completely agree with Millman that equating our value with external metrics is exhausting. True fulfillment comes from loving the daily process of learning and creating, not just checking off a finish line.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Fleeting nature:</span> Lasting for a very short time; brief.</li>
+                        <li><span class="word">External validation:</span> Seeking approval, praise, or recognition from outside sources like other people or metrics.</li>
+                        <li><span class="word">Heed your inner calling:</span> To pay attention to or obey a strong inner urge or desire to do a particular character of work.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 5 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>5. Why You Should Keep a List of What Makes You Laugh</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/05/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 31 MAY 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/fKsB92bvQI4?si=RXorqGJVnRHFRXwk" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="5.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>In this interview, host Elise Hu talks with comedian and author Chris Duffy about his book "Humor Me." Duffy shares the core pillars of humor, explaining that a true sense of humor is not about telling the best jokes, but about noticing small, joyful details in a negative world, laughing at our own mistakes, and taking social risks. He shares a vulnerable personal story about his wife's chronic health issues to show that while humor cannot fix physical pain, it acts as a mental release valve to ease deep tension during dark times. He concludes by introducing "selective vulnerability," where leaders use humor to build trust safely.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>This discussion offers a very practical and comforting view of humor. Often, we think humor is just for entertainment, but Duffy proves it is a tool for survival and deep human connection. I love his suggestion of keeping a list of things that make us laugh; it is an easy way to build mental resilience. His point about laughing at ourselves rather than trying to look "cool" is also a great lesson in humility and building genuine friendships.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Mundane small talk:</span> Dull, ordinary, or routine conversations that lack deep meaning.</li>
+                        <li><span class="word">Selective vulnerability:</span> Choosing to show your human, imperfect side in a calculated way to connect with others without losing authority.</li>
+                        <li><span class="word">Arsenal of joy:</span> A collection of resources or memories that can be used to bring happiness during difficult times.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 6 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>6. A Whale's-Eye-View of the Ocean</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/06/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 01 JUNE 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/nGuYas7G3q4?si=TD9HI736dOscRSfl" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="6.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>The speaker, an engineer on a National Geographic ship, talks about making cheap underwater robots so anyone can explore the ocean. He shares a story from the Azores where his team put a homemade camera on a sperm whale. The camera went over a mile deep and caught amazing video of the whale using clicking sounds to hunt and talk to another whale. He wraps up by saying that technology is so good now that the only thing limiting us is our own curiosity.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>I think this talk is really moving because it mixes engineering with a great story. It shows that science is not just about numbers, but about understanding life on Earth. Seeing how these big whales talk to each other in the deep, dark ocean proves that the sea is not a lonely place. It inspired me to see that with a little creativity, we can build simple tools to solve the world's greatest mysteries.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Sequestered:</span> Isolated or hidden away from everyone else, which happened to people during COVID-19.</li>
+                        <li><span class="word">With bated breath:</span> In a nervous or excited state of anticipation, holding one's breath.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 7 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>7. The Missing Ingredient in Every Peace Deal</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/07/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 02 JUNE 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/BI3TXc1WtJ8?si=oOONRv_oRqEkCqi2" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="7.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>The speaker is a peacebuilder born in Palestine who worked for the UN for a long time. She says that the usual Western way of making peace is too slow and full of rules, so it often fails. To make peace last, she suggests a realistic plan based on what each side actually needs, rather than just nice ideas. She created a system called STIR to help people work together. She used this system after the October 7 conflict to bring over 550 Israeli and Palestinian leaders together to work on a shared political solution for the region.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>I think this talk gives a very realistic way to solve conflicts. Often, global peace efforts focus too much on nice feelings, which fail when things get tough. I completely agree with the speaker that working together must start with shared needs, like safety and respect, rather than trying to agree on morals. Her STIR plan is a smart approach that proves even enemies can work together if they realize that the current situation is hurting their own future.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Principled pragmatism:</span> A businesslike or practical approach to solving problems that is guided by strong core values rather than just blind emotion.</li>
+                        <li><span class="word">Inflection point:</span> A time of significant change or a turning point in a situation.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 8 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>8. How Screens Stole Childhood - and How to Get It Back</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/08/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 04 JUNE 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/DH9L7vJO3DE?si=8dB9L7vJO3DE" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="8.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>Social psychologist Jonathan Haidt says that growing up with phones has really hurt young people. It replaces real-world playing and talking with shallow screen time. He explains that too many short videos ruin kids' attention spans, using screens in classrooms lowers test scores, and AI friends can stop children from making real emotional connections. To fix this, he suggests three rules: ban social media until age 16, keep screens out of classrooms, and tightly control AI toys made for kids.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>I think Haidt's warnings are scary but very true for our generation. We often love technology without thinking, but seeing countries like Sweden go back to real paper textbooks proves that too many screens hurt our brains. I completely agree that short videos ruin our attention spans; it is a daily struggle for many students now. Keeping phones out of schools and helping kids play in the real world is not old-fashioned-it is a necessary step to protect our minds and mental health.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Ultrasocial:</span> Extremely social, referring to the human evolutionary need to live and cooperate in large, deeply connected real-world groups.</li>
+                        <li><span class="word">Cognitive offloading:</span> The use of physical actions or digital tools (like AI) to reduce the mental effort needed to solve a task, which can weaken thinking skills.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 9 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>9. How to Give Feedback That Lands</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/09/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 05 JUNE 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/OAllucguNzY?si=H_qB8eURY4LFhDxp" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="9.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>The speaker, a psychologist and business coach, explains how low emotional intelligence hurts a company's results. She talks about common mistakes, like hiding bad feedback between compliments or just dropping vague hints. To fix this, she shares a system called "Leadership Activated" which uses three skills: Connect (making workers feel safe and seen), Correct (giving clear, kind feedback without making people feel bad), and Cultivate (coaching people regularly in real-time). She concludes that teams do their best work only when they feel truly valued as human beings.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>In my opinion this talk is highly useful because it challenges the cold, robotic way bosses usually treat their teams. I completely agree that correcting someone without connecting with them just feels like rejection. This is true for office jobs, but also for group projects at university. Replacing old tricks like hiding bad feedback with clear and kind words is a great lesson. It proves that being good with feelings is not a useless skill, but a powerful way to get real results.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">Feedback sandwich technique:</span> A management method where critical feedback is hidden between two pieces of praise, which often creates false expectations.</li>
+                        <li><span class="word">Coddling:</span> Treating someone with excessive indulgence or overprotecting them, which happens when managers avoid giving any developmental feedback.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT 10 -->
+        <div class="card">
+            <div class="card-header">
+                <h3>10. How to Google Your Symptoms Without Freaking Out</h3>
+            </div>
+            <div class="card-body">
+                <div class="meta-grid">
+                    <div class="meta-item"><strong>Accessed Date:</strong> 06/10/2026</div>
+                    <div class="meta-item"><strong>Page Name:</strong> TED</div>
+                    <div class="meta-item"><strong>Publicized Date:</strong> 07 JUNE 2026</div>
+                    <div class="meta-item"><strong>Link:</strong> <a href="https://youtu.be/6tC4NLu20Cc?si=aUPFx77IMAGTwnHM" target="_blank">Watch on YouTube</a></div>
+                </div>
+                <div class="image-placeholder"><img src="10.jpg"  width="600" height="400"></div>
+                <div class="content-block">
+                    <h4>Summary</h4>
+                    <p>The speaker is a doctor who used to work at WebMD. He talks about how there is too much health information online, since people do over one billion health searches every day. He explains that while the internet and AI can be helpful, they do not know your personal medical history, which often makes people worried or confused. Also, apps like Instagram often spread wrong medical facts because influencers are just trying to sell products. He concludes that just like we check money advice with experts, we must check online health facts and trust real relationships with doctors instead of computer chatbots.</p>
+                </div>
+                <div class="content-block">
+                    <h4>My Opinion</h4>
+                    <p>I think this talk is about a habit that almost everyone on the internet has. Most of us have Googled a small problem, like a headache, and ended up terrified that it was a brain tumor after ten minutes. I completely agree with the speaker that just having information is not the same as having real knowledge. While AI tools are useful, blindly trusting influencers or computer apps can lead to dangerous medical mistakes. We need to take care of our health just like our money and trust real, certified doctors for the final answer.</p>
+                </div>
+                <div class="vocab-box">
+                    <div class="vocab-title">Reflective Growth :- New Words</div>
+                    <ul class="vocab-list">
+                        <li><span class="word">CYBERCHONDRIAC:</span> A person who compulsively searches the internet for medical information and imagines they have serious diseases.</li>
+                        <li><span class="word">CORROBORATE:</span> To confirm or give support to a statement, theory, or finding by comparing it with other reliable sources.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Academic Assignment Portfolio | UWU/ICT/24/046</p>
+    </footer>
+
+</body>
+</html>
